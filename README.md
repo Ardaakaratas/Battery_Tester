@@ -2,11 +2,9 @@
 
 Simple 1.5V AA/AAA battery voltage tester using an Arduino Uno and a 16x2 I2C LCD. No external LCD libraries or resistors needed; it drives the LCD directly over `Wire.h` and reads the battery straight from `A0`.
 
-## Demo
+## Video
 
-Comparison with a digital multimeter (1.607 V vs 1.59-1.60 V on the Arduino):
-
-<BURAYA_GITHUB_VIDEO_LINKI>
+https://github.com/user-attachments/assets/2229549f-797e-4c20-85e7-6b4e201794f2
 
 ## Parts
 
